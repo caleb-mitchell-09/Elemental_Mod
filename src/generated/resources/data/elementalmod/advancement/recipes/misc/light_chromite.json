@@ -1,0 +1,43 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_blank_chromite": {
+      "conditions": {
+        "items": [
+          {
+            "items": "elementalmod:blank_chromite"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_light_gem": {
+      "conditions": {
+        "items": [
+          {
+            "items": "elementalmod:light_gem"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "elementalmod:light_chromite"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_blank_chromite",
+      "has_light_gem"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "elementalmod:light_chromite"
+    ]
+  }
+}

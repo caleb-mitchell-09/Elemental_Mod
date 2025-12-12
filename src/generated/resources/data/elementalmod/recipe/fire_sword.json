@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "minecraft:stick"
+    },
+    "G": {
+      "item": "elementalmod:fire_chromite"
+    }
+  },
+  "pattern": [
+    " G ",
+    " G ",
+    " C "
+  ],
+  "result": {
+    "count": 1,
+    "id": "elementalmod:fire_sword"
+  }
+}

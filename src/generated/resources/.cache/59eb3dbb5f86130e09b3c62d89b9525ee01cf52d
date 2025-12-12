@@ -1,0 +1,8 @@
+// 1.21	2025-11-30T18:36:11.6206188	Loot Tables
+2ce0259abda5cbb99e2d18adff7aa3e837c5c929 data/elementalmod/loot_table/blocks/dark_ore.json
+7dbe9ce3e47e394d4735aa2d8e84baf2224e78d6 data/elementalmod/loot_table/blocks/electric_ore.json
+9c2594d05b60d893d75c62831abf5eeb805bb84c data/elementalmod/loot_table/blocks/fire_ore.json
+0843fcaec4e47c1f4ef00c60d650712b3a51ce50 data/elementalmod/loot_table/blocks/ice_ore.json
+9df4b17ff69bcb60804da739a88535bed8b57828 data/elementalmod/loot_table/blocks/light_ore.json
+ba0b41f81a943a6a63a604ba7a168b95f2422568 data/elementalmod/loot_table/blocks/nature_ore.json
+30473505f3d5b2941186ecced77d843c4ff791fb data/elementalmod/loot_table/blocks/water_ore.json

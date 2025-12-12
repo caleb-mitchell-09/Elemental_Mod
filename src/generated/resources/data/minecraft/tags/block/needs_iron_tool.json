@@ -1,0 +1,11 @@
+{
+  "values": [
+    "elementalmod:fire_ore",
+    "elementalmod:ice_ore",
+    "elementalmod:nature_ore",
+    "elementalmod:electric_ore",
+    "elementalmod:water_ore",
+    "elementalmod:light_ore",
+    "elementalmod:dark_ore"
+  ]
+}

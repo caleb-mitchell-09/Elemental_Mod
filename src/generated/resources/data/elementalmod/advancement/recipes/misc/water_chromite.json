@@ -1,0 +1,43 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_blank_chromite": {
+      "conditions": {
+        "items": [
+          {
+            "items": "elementalmod:blank_chromite"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "elementalmod:water_chromite"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_water_gem": {
+      "conditions": {
+        "items": [
+          {
+            "items": "elementalmod:water_gem"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_blank_chromite",
+      "has_water_gem"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "elementalmod:water_chromite"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "elementalmod:blank_chromite"
+    },
+    "G": {
+      "item": "elementalmod:fire_gem"
+    }
+  },
+  "pattern": [
+    " G ",
+    "GCG",
+    " G "
+  ],
+  "result": {
+    "count": 1,
+    "id": "elementalmod:fire_chromite"
+  }
+}

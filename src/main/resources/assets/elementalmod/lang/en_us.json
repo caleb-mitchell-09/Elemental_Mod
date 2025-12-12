@@ -1,0 +1,36 @@
+{
+  "item.elementalmod.fire_chromite": "Fire Chromite",
+  "item.elementalmod.ice_chromite": "Ice Chromite",
+  "item.elementalmod.electric_chromite": "Electric Chromite",
+  "item.elementalmod.nature_chromite": "Nature Chromite",
+  "item.elementalmod.water_chromite": "Water Chromite",
+  "item.elementalmod.light_chromite": "Light Chromite",
+  "item.elementalmod.dark_chromite": "Dark Chromite",
+  "item.elementalmod.blank_chromite": "Blank Chromite",
+  "item.elementalmod.fire_gem": "Fire Gem",
+  "item.elementalmod.ice_gem": "Ice Gem",
+  "item.elementalmod.electric_gem": "Electric Gem",
+  "item.elementalmod.nature_gem": "Nature Gem",
+  "item.elementalmod.water_gem": "Water Gem",
+  "item.elementalmod.light_gem": "Light Gem",
+  "item.elementalmod.dark_gem": "Dark Gem",
+
+  "block.elementalmod.light_ore": "Light Ore",
+  "block.elementalmod.ice_ore": "Ice Ore",
+  "block.elementalmod.electric_ore": "Electric Ore",
+  "block.elementalmod.dark_ore": "Dark Ore",
+  "block.elementalmod.water_ore": "Water Ore",
+  "block.elementalmod.fire_ore": "Fire Ore",
+  "block.elementalmod.nature_ore": "Nature Ore",
+
+  "item.elementalmod.light_sword": "Light Sword",
+  "item.elementalmod.ice_sword": "Ice Sword",
+  "item.elementalmod.electric_sword": "Electric Sword",
+  "item.elementalmod.dark_sword": "Dark Sword",
+  "item.elementalmod.water_sword": "Water Sword",
+  "item.elementalmod.fire_sword": "Fire Sword",
+  "item.elementalmod.nature_sword": "Nature Sword",
+
+  "creativetab.elementalmod.elemental_items": "Elemental Items",
+  "creativetab.elementalmod.elemental_blocks": "Elemental Blocks"
+}
